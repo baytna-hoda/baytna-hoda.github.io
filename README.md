@@ -1,1 +1,0 @@
-# baytna-hoda
