@@ -795,7 +795,7 @@ res.innerHTML=out}
 function icon(k){return I[k]}
 function gradeChip(l){const m={sahihayn:["ok","صحيح: متفق عليه"],sahih:["ok","صحيح"],quran:["ok","قرآن كريم"],mix:["wn","درجته مختلف فيها"]}[l.gk];return `<span class="chip ${m[0]}">${I.ok}${m[1]}</span>`}
 function sadHTML(){
- const pool=[156,157,158,159,45,47];const x=LIB[pool[dayN()%pool.length]];
+ const pool=[156,157,158,45,47,205,222];const x=LIB[pool[dayN()%pool.length]];
  const today=new Date().toISOString().slice(0,10);const g=ld("sadaqa",{});const doneToday=g.d===today;
  const src=(x.ref||"").split(". الدرس")[0];
  return `<div class="card lesson"><div class="row" style="justify-content:space-between;align-items:center"><span class="chip">صدقة اليوم</span></div>
